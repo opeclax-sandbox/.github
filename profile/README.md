@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/itermux-wordmark.svg" alt="ITermux — iOS Terminal, SSH and SFTP" width="560">
+  <img src="assets/ITermux-ios.png.png" alt="ITermux — iOS Terminal, SSH and SFTP" width="560">
 </p>
 
 <p align="center">
