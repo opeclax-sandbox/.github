@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/branding/itermux-app-icon.svg" alt="ITermux app icon" width="160">
+  <img src="assets/itermux-app-icon.svg" alt="ITermux app icon" width="160">
 </p>
 
 # ITermux
